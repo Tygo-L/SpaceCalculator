@@ -619,7 +619,7 @@ export default function Home() {
       throttleTimer = setTimeout(() => {
         resetIdleTimer();
         throttleTimer = null;
-      }, 200); // Throttle activity checks to every 200ms
+      }, 200);
     };
 
     window.addEventListener("mousemove", handleUserActivity);
