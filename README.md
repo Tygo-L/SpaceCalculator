@@ -6,5 +6,5 @@ ___
 ## installation 
 - #### First you want to clone the repo.
 - #### Then run `npm i`.
-- #### Now we can run it with the command `npm run dev`.
+- #### Now we can start it with the command `npm run dev`.
 ___
